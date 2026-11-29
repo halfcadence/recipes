@@ -6,6 +6,10 @@ permalink: /changelog/
 toc: true
 ---
 
+## 2026-11-29
+
+- Doubled the batter in [Gâteau Invisible]({{ '/r/gateau-invisible' | relative_url }}) against the same 500g apples after the no-milk bake came out better but still custardy: 2 eggs, 130g flour, 80g sugar, 40g butter. Apples go from 2.8× to 1.4× the batter weight; the bake is 90–110 minutes and untested. Notes keep the half batter.
+
 ## 2026-11-16
 
 - Made [Gâteau Invisible]({{ '/r/gateau-invisible' | relative_url }}) cakier after a half-batch bake (2 Honeycrisp, 1 egg, a little less sugar) came out good but custardy: milk 60g → 0, flour 100g → 125g, eggs 3 → 2, sugar 90g → 75g. Structure goes 28% → 38%, liquid 35% → 24%. Notes keep the milk version and add a half batch. This version is untested.
