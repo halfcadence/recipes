@@ -6,6 +6,10 @@ permalink: /changelog/
 toc: true
 ---
 
+## 2026-12-21
+
+- **Added [Mentaiko Pasta]({{ '/r/mentaiko-pasta' | relative_url }}) to Mains (No. 147)** — [Just One Cookbook](https://www.justonecookbook.com/classic-mentaiko-pasta/)'s spaghetti tossed off the heat with mentaiko, milk, cream, butter and soy sauce, topped with shiso and nori. Converted from tablespoons; only the spaghetti weight is the source's, the rest are standard conversions (salt assumes Diamond Crystal). No hero photo.
+
 ## 2026-11-16
 
 - Made [Gâteau Invisible]({{ '/r/gateau-invisible' | relative_url }}) cakier after a half-batch bake (2 Honeycrisp, 1 egg, a little less sugar) came out good but custardy: milk 60g → 0, flour 100g → 125g, eggs 3 → 2, sugar 90g → 75g. Structure goes 28% → 38%, liquid 35% → 24%. Notes keep the milk version and add a half batch. This version is untested.
