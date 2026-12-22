@@ -3,42 +3,48 @@ title: Mentaiko Pasta
 category: mains
 number: 147
 yield: 2
-source: https://www.justonecookbook.com/classic-mentaiko-pasta/
+source: https://www.kurashiru.com/recipes/b80b0e99-5929-45d1-a945-a853e8603958
+chef: Shinji Harada, Aroma Fresca
 ---
 
 ## Ingredients
 
 | | |
 |---|---|
-| 17g | Diamond Crystal kosher salt, for the pasta water |
+| 20g | sake |
+| 2000g | water |
+| 20g | salt |
 | 226g | spaghetti |
-| 30g | whole milk |
-| 30g | heavy cream |
-| 28g | unsalted butter, melted |
-| 18g | soy sauce |
-| | black pepper, freshly ground |
-| 60g | karashi mentaiko (spicy pollock or cod roe), about 2 sacs |
-| | shiso leaves |
-| | kizami nori (shredded nori) |
+| 1 clove | garlic, halved |
+| 140g | karashi mentaiko (spicy pollock or cod roe) |
+| 55g | extra-virgin olive oil |
+| 6 sprigs | Italian parsley |
 
 ## Steps
 
-1. Bring a large pot of water to a boil. Add the salt and cook the spaghetti until al dente, about 10 minutes or per the package.
+1. Bring the sake to a boil to cook off the alcohol. Let cool.
 
-2. In a large bowl, combine milk, cream, butter, and soy sauce. Add black pepper and stir. The butter may firm up; the hot pasta melts it.
+2. Bring the water to a boil with the salt. Cook the spaghetti per the package. Reserve some pasta water before draining.
 
-3. Slit each mentaiko sac lengthwise. Scrape or squeeze out the roe and discard the membrane. Stir the roe into the sauce.
+3. Rub the cut sides of the garlic around the inside of a large bowl. Discard the garlic.
 
-4. Drain the spaghetti and transfer it straight to the bowl. Toss until the butter melts and the sauce coats every strand. Taste and adjust with pepper and salt.
+4. Slit each mentaiko sac lengthwise. Scrape out the roe and discard the membrane. Add the roe, cooled sake, and olive oil to the bowl and mix.
 
-5. Stack the shiso leaves, roll them up, and slice into thin strips. Plate the pasta and top with shiso and nori.
+5. Strip the parsley leaves and chop coarsely.
+
+6. Drain the spaghetti and toss it in the bowl. If the sauce feels heavy or the oil pools, add 15g pasta water and toss again.
+
+7. Plate and top with parsley.
 
 <div class="notes" markdown="1">
 ## Notes
 
-- Tarako is the same roe without the chili and swaps 1:1. Uncolored roe gives a paler sauce than the bright pink kind.
-- The roe is never cooked; the hot pasta only warms it. Toss in the bowl, off the heat, or the eggs turn firm and grainy.
-- Scale at 113g spaghetti and 1 sac (30g) of roe per serving.
-- No kizami nori: cut a nori sheet into 5cm strips with scissors.
-- Doesn't keep. Reheating overcooks the roe.
+- Scaled to 113g spaghetti per serving. Harada's original serves 2 on 160g spaghetti, 100g roe, 40g olive oil, and 15g sake.
+- The roe is never cooked. Hot sake or a hot pan turns it firm and grainy; the drained pasta only warms it.
+- The oil isn't heated, so its flavor is the sauce. Use a fruity extra-virgin.
+- Rub the garlic, don't mince it. Minced raw garlic overpowers the roe.
+- No soy or added salt; the roe and pasta water cover it. Taste before adding any.
+- Mentaiko sacs vary in size; buy by weight. Tarako (unspiced) swaps 1:1. Uncolored roe makes a paler sauce.
+- Shiso and kizami nori in place of the parsley give a Japanese finish. A squeeze of lemon also works.
+- Doesn't keep. Reheating cooks the roe.
 </div>

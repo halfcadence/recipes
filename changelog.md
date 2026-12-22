@@ -8,6 +8,7 @@ toc: true
 
 ## 2026-12-21
 
+- Replaced [Mentaiko Pasta]({{ '/r/mentaiko-pasta' | relative_url }}) with Chef Shinji Harada's version from [Kurashiru](https://www.kurashiru.com/recipes/b80b0e99-5929-45d1-a945-a853e8603958): no dairy or soy, just roe, extra-virgin olive oil and cooked-off sake in a garlic-rubbed bowl, topped with parsley. Scaled from his 160g of spaghetti to 226g (roe 140g, oil 55g, sake 20g). The Just One Cookbook cream version is gone. Untested.
 - **Added [Mentaiko Pasta]({{ '/r/mentaiko-pasta' | relative_url }}) to Mains (No. 147)** — [Just One Cookbook](https://www.justonecookbook.com/classic-mentaiko-pasta/)'s spaghetti tossed off the heat with mentaiko, milk, cream, butter and soy sauce, topped with shiso and nori. Converted from tablespoons; only the spaghetti weight is the source's, the rest are standard conversions (salt assumes Diamond Crystal). No hero photo.
 
 ## 2026-11-16
