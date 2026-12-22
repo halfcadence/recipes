@@ -67,6 +67,8 @@ title: Recipes
 <h2 class="cat-h"><span class="lb">Sides</span></h2>
 <ul class="cat-list">
 <li><a href="./r/robuchon-mashed-potatoes">Mashed Potatoes</a></li>
+<li><a href="./r/cauliflower-puree">Cauliflower Purée</a></li>
+<li><a href="./r/mushy-peas">Mushy Peas</a></li>
 <li><a href="./r/pickled-cabbage">Pickled Cabbage</a></li>
 <li><a href="./r/pickled-daikon">Pickled Daikon</a></li>
 <li><a href="./r/kinpira-gobo">Kinpira Gobo</a></li>
