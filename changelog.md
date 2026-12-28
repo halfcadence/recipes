@@ -6,6 +6,10 @@ permalink: /changelog/
 toc: true
 ---
 
+## 2026-12-28
+
+- [Prime Rib]({{ '/r/prime-rib' | relative_url }}) now pulls at 118–120°F for medium-rare in a 250°F oven, down from the source's 130°F: a roast pulled at 120°F climbed to 137°F under foil. The 150°F oven temperatures are unchanged and untested.
+
 ## 2026-12-21
 
 - **Added [Cauliflower Purée]({{ '/r/cauliflower-puree' | relative_url }}) to Sides (No. 148)**: [Gourmet](https://www.epicurious.com/recipes/food/views/cauliflower-puree-230767)'s version, poached in half-and-half under parchment and blended with 60g of the liquid. Picked over Ted Allen, Ottolenghi, Laurie Gear, Guy Fieri and BBC Good Food. The 30g of butter blended in at the end is an addition the source doesn't have. Converted from cups; untested. No hero photo.

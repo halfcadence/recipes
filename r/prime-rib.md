@@ -20,7 +20,7 @@ chef: J. Kenji López-Alt
 
 2. Preheat oven to the lowest possible setting (150°F ideal, 250°F if that's your oven's minimum). Place roast fat-cap up on a rack in a roasting pan.
 
-3. Roast until center registers 120–125°F for rare, 130°F for medium-rare, or 135°F for medium. At 150°F oven: 5.5–6.5 hours. At 250°F oven: 3.5–4 hours.
+3. At 250°F, roast until center registers 118–120°F for medium-rare, 3.5–4 hours; it keeps climbing under foil. At 150°F, roast to 120–125°F for rare, 130°F for medium-rare, or 135°F for medium, 5.5–6.5 hours.
 
 4. Remove roast and tent loosely with foil. Rest at least 30 minutes, up to 1.5 hours. Meanwhile, preheat oven to 500–550°F.
 
@@ -31,6 +31,7 @@ chef: J. Kenji López-Alt
 <div class="notes" markdown="1">
 ## Notes
 
+- Tested at 250°F: pulled at 120°F, climbed to 137°F resting under foil. Leave the probe in while it rests. The source pulls at 130°F for medium-rare.
 - Plan on 450g bone-in roast per person (each rib adds 680–900g).
 - The reverse sear (low then high) eliminates the gray overcooked band you get from traditional high-heat roasting.
 - No need to rest after the final sear — only the very exterior is affected.
