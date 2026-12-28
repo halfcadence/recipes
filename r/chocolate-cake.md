@@ -28,10 +28,10 @@ yield: One 8-inch cake, 8 servings
 
 | | |
 |---|---|
-| 295g | semisweet or bittersweet chocolate (about 66% cacao), chopped |
-| 295g | heavy cream |
-| 60g | whole milk |
-| 60g | unsalted butter, room temperature |
+| 440g | semisweet or bittersweet chocolate (about 66% cacao), chopped |
+| 440g | heavy cream |
+| 90g | whole milk |
+| 90g | unsalted butter, room temperature |
 
 ## Steps
 
@@ -47,7 +47,7 @@ yield: One 8-inch cake, 8 servings
 
 6. Cool in the pan 15 minutes. Turn out while still warm, running a knife around the edge if it sticks. Cool completely.
 
-7. Make the ganache: bring cream and 60g milk to a boil. Pour over the chocolate in two additions, stirring until melted and smooth. Stir, don't whisk. Stir in the butter.
+7. Make the ganache: bring cream and 90g milk to a boil. Pour over the chocolate in two additions, stirring until melted and smooth. Stir, don't whisk. Stir in the butter.
 
 8. Refrigerate the ganache about 30 minutes, until it spreads like soft butter. If it sets too firm, leave it at room temperature until it loosens.
 
@@ -72,7 +72,7 @@ Total batter weight: **1001g**
 | Egg/protein | 21g | 2.1% |
 | Leavening and salt | 6g | 0.6% |
 
-**A butter-cake build made with oil:** structure, sugar, and liquid all land in the dense butter cake range (25–30%, 25–35%, 20–30%). Fat is just under it (15–25%), and so is whole egg at 9% (12–18%), so the crumb is lighter and less rich than a pound-style cake. The oil stays liquid when cold, which keeps it soft from the fridge. The ganache (710g) is not counted.
+**A butter-cake build made with oil:** structure, sugar, and liquid all land in the dense butter cake range (25–30%, 25–35%, 20–30%). Fat is just under it (15–25%), and so is whole egg at 9% (12–18%), so the crumb is lighter and less rich than a pound-style cake. The oil stays liquid when cold, which keeps it soft from the fridge. The ganache (1060g) is not counted.
 
 </div>
 
@@ -81,7 +81,7 @@ Total batter weight: **1001g**
 
 - Use natural cocoa. The baking soda needs its acid; Dutch-process has little.
 - Don't add extra cocoa for a darker cake. Doubling it to 90g bakes dry.
-- The ganache is 1⅓ times Ansel's batch (220g chocolate, 220g cream, 45g milk, 45g butter). One batch is enough to fill and coat the cake without the poured glaze.
+- The ganache is a double batch, with extra for spills and drips. Ansel's single batch is 220g chocolate, 220g cream, 45g milk, 45g butter.
 - For a sturdier, tangier cake, use buttermilk in place of the milk in the batter.
 - To serve it plain, skip the ganache and dust the pan with cocoa instead of flour, so no white spots show.
 - Leftover ganache: chill 1–2 hours, roll into balls, and coat in cocoa powder. Keeps 3 days refrigerated.
