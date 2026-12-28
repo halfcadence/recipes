@@ -98,6 +98,7 @@ title: Recipes
 <li><a href="./r/vietnamese-coffee-marble-cookies">Vietnamese Coffee Marble Cookies</a></li>
 <li><a href="./r/chocolate-brownies">Chocolate Brownies</a></li>
 <li><a href="./r/matcha-brownies">Matcha Brownies</a></li>
+<li><a href="./r/chocolate-cake">Chocolate Cake</a></li>
 <li><a href="./r/matcha-chiffon-cake">Matcha Chiffon Cake</a></li>
 <li><a href="./r/earl-grey-chiffon-cake">Earl Grey Chiffon Cake</a></li>
 <li><a href="./r/chocolate-gateau-au-chocolat">Gateau au Chocolat</a></li>
