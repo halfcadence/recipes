@@ -9,8 +9,6 @@ yield: One 8-inch cake, 8 servings
 
 ## Ingredients
 
-**(A) Cake**
-
 | | |
 |---|---|
 | | Unsalted butter and flour, for the pan |
@@ -23,15 +21,7 @@ yield: One 8-inch cake, 8 servings
 | 2 | large eggs (90g without shell) |
 | 115g | vegetable oil |
 | 225g | whole milk |
-
-**(B) Ganache**
-
-| | |
-|---|---|
-| 440g | semisweet or bittersweet chocolate (about 66% cacao), chopped |
-| 440g | heavy cream |
-| 90g | whole milk |
-| 90g | unsalted butter, room temperature |
+| 1 batch | [chocolate ganache]({{ '/r/chocolate-ganache' | relative_url }}) |
 
 ## Steps
 
@@ -39,7 +29,7 @@ yield: One 8-inch cake, 8 servings
 
 2. Whisk flour, sugar, cocoa, baking powder, baking soda, and salt in a large bowl until no lumps remain.
 
-3. In a second bowl, whisk eggs, oil, and 225g milk until combined.
+3. In a second bowl, whisk eggs, oil, and milk until combined.
 
 4. Add the wet ingredients to the dry in three additions, mixing with a spatula after each, until smooth. Whisk out any lumps.
 
@@ -47,15 +37,13 @@ yield: One 8-inch cake, 8 servings
 
 6. Cool in the pan 15 minutes. Turn out while still warm, running a knife around the edge if it sticks. Cool completely.
 
-7. Make the ganache: bring cream and 90g milk to a boil. Pour over the chocolate in two additions, stirring until melted and smooth. Stir, don't whisk. Stir in the butter.
+7. Make the [chocolate ganache]({{ '/r/chocolate-ganache' | relative_url }}) and chill it until it spreads like soft butter, about 30 minutes.
 
-8. Refrigerate the ganache about 30 minutes, until it spreads like soft butter. If it sets too firm, leave it at room temperature until it loosens.
+8. Trim the domed top off the cake. Slice the cake horizontally into 3 even layers.
 
-9. Trim the domed top off the cake. Slice the cake horizontally into 3 even layers.
+9. Spread ganache between the layers, then over the top and sides in a thin, even coat. Save about one-third of the ganache for the glaze. Refrigerate the cake 15 minutes.
 
-10. Spread ganache between the layers, then over the top and sides in a thin, even coat. Save about one-third of the ganache for the glaze. Refrigerate the cake 15 minutes.
-
-11. Microwave the reserved ganache in 15-second bursts until just pourable. Set the cake on a rack over a lined tray, pour the ganache over the center, and push it over the sides with an offset spatula.
+10. Microwave the reserved ganache in 15-second bursts until just pourable. Set the cake on a rack over a lined tray, pour the ganache over the center, and push it over the sides with an offset spatula.
 
 ## Analysis
 
@@ -81,9 +69,7 @@ Total batter weight: **1001g**
 
 - Use natural cocoa. The baking soda needs its acid; Dutch-process has little.
 - Don't add extra cocoa for a darker cake. Doubling it to 90g bakes dry.
-- The ganache is a double batch, with extra for spills and drips. Ansel's single batch is 220g chocolate, 220g cream, 45g milk, 45g butter.
 - For a sturdier, tangier cake, use buttermilk in place of the milk in the batter.
 - To serve it plain, skip the ganache and dust the pan with cocoa instead of flour, so no white spots show.
-- Leftover ganache: chill 1–2 hours, roll into balls, and coat in cocoa powder. Keeps 3 days refrigerated.
 - Best the day it's baked. Unfrosted, it keeps wrapped 3 days in the fridge or 3 weeks in the freezer; thaw overnight in the fridge.
 </div>

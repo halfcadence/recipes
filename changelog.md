@@ -8,6 +8,7 @@ toc: true
 
 ## 2026-12-28
 
+- **Added [Chocolate Ganache]({{ '/r/chocolate-ganache' | relative_url }}) to Pantry (No. 151)**, split out of [Chocolate Cake]({{ '/r/chocolate-cake' | relative_url }}), which now calls for one batch. Amounts are unchanged.
 - **Added [Chocolate Cake]({{ '/r/chocolate-cake' | relative_url }}) to Sweets (No. 150)**: Dominique Ansel's go-to chocolate cake from *Everyone Can Bake*, in three layers, filled and glazed with his [dark chocolate ganache](https://www.youtube.com/watch?v=fsYvgNcii7c). Cake weights are his; the ganache is a double batch, to leave room for mess. Untested as written.
 - [Prime Rib]({{ '/r/prime-rib' | relative_url }}) now pulls at 118–120°F for medium-rare in a 250°F oven, down from the source's 130°F: a roast pulled at 120°F climbed to 137°F under foil. The 150°F oven temperatures are unchanged and untested.
 - Added a size-to-time chart to [Prime Rib]({{ '/r/prime-rib' | relative_url }}) for a 250°F oven. Only the 4.8kg row is tested (4 hours to 120°F); the others are estimates. The rest limit goes from 1.5 to 1¾ hours, as cooked.

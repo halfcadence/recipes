@@ -185,6 +185,7 @@ title: Recipes
 <li><a href="./r/coffee-syrup">Coffee Syrup</a></li>
 <li><a href="./r/pate-brisee">Pâte Brisée</a></li>
 <li><a href="./r/tart-shell">Tart Shell</a></li>
+<li><a href="./r/chocolate-ganache">Chocolate Ganache</a></li>
 <li><a href="./r/cocktail-sauce">Cocktail Sauce</a></li>
 </ul>
 </section>
