@@ -41,7 +41,7 @@ Total dough: **361g** (3g salt not broken out)
 | Sugar | — | — |
 | Egg/protein | 4g | 1.1% |
 
-**Structure and fat sit where [matcha shortbread]({{ '/r/matcha-shortbread' | relative_url }}) does (51.5% / 23.5%); the water is what makes it a pastry rather than a sand.** Shortbread's 9% liquid and no free water can't develop gluten, so it crumbles; brisée's 18% develops just enough to roll thin and stand up as a 2-inch wall. Fat to flour is 1:2 — the classic brisée ratio, and the ceiling before the dough turns short enough to tear when lined.
+**[Matcha shortbread]({{ '/r/matcha-shortbread' | relative_url }}) has less structure and more fat (46.7% / 28.8%), but the water is what makes this a pastry rather than a sand.** Shortbread's 6% liquid and no free water can't develop gluten, so it crumbles; brisée's 18% develops just enough to roll thin and stand up as a 2-inch wall. Fat to flour is 1:2 — the classic brisée ratio, and the ceiling before the dough turns short enough to tear when lined.
 
 </div>
 

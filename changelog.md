@@ -6,6 +6,12 @@ permalink: /changelog/
 toc: true
 ---
 
+## 2027-01-01
+
+- Reworked [Matcha Shortbread]({{ '/r/matcha-shortbread' | relative_url }}) after it baked chalky and grainy: cornstarch 54g → 0, milk 20g → 0, everything else unchanged. Butter to flour and starch goes from 0.55 to 0.75; yield 27 → 24. Untested. The figures [Pâte Brisée]({{ '/r/pate-brisee' | relative_url }}) and [Pineapple Cake Tart]({{ '/r/pineapple-cake-tart' | relative_url }}) quote from it are updated.
+- **Added [Shortbread]({{ '/r/shortbread' | relative_url }}) to Sweets (No. 152)**: [King Arthur](https://www.kingarthurbaking.com/recipes/shortbread-recipe)'s pan shortbread, without the almond extract and chocolate dip, and with unsalted butter plus the extra salt they give for it. Untested. No hero photo.
+- **Added [Lemon Curd Shortbread]({{ '/r/lemon-curd-shortbread' | relative_url }}) to Sweets (No. 153)**: [Zestful Kitchen](https://zestfulkitchen.com/lemon-curd-thumbprint-cookies/)'s lemon curd thumbprints. Butter, sugar, flour and cornstarch weights are the source's; the rest are converted from spoons, and the curd is cut to what the cookies hold. Untested. No hero photo.
+
 ## 2026-12-28
 
 - **Added [Chocolate Ganache]({{ '/r/chocolate-ganache' | relative_url }}) to Pantry (No. 151)**, split out of [Chocolate Cake]({{ '/r/chocolate-cake' | relative_url }}), which now calls for one batch. Amounts are unchanged.

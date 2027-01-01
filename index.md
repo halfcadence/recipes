@@ -93,7 +93,9 @@ title: Recipes
 <li><a href="./r/double-chocolate-chip-cookies">Double Chocolate Chip Cookies</a></li>
 <li><a href="./r/matcha-white-choco-cookies">Matcha White Chocolate Cookies</a></li>
 <li><a href="./r/brown-butter-hojicha-cookies">Hojicha Cookies</a></li>
+<li><a href="./r/shortbread">Shortbread</a></li>
 <li><a href="./r/matcha-shortbread">Matcha Shortbread</a></li>
+<li><a href="./r/lemon-curd-shortbread">Lemon Curd Shortbread</a></li>
 <li><a href="./r/matcha-latte-cookies">Matcha Latte Cookies</a></li>
 <li><a href="./r/vietnamese-coffee-marble-cookies">Vietnamese Coffee Marble Cookies</a></li>
 <li><a href="./r/chocolate-brownies">Chocolate Brownies</a></li>
